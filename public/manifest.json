@@ -1,0 +1,11 @@
+{
+  "name": "Nebula: Beyond the Bubbles",
+  "short_name": "Nebula",
+  "description": "Restore lost energy across five living worlds in an original sci-fi bubble shooter.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "portrait-primary",
+  "background_color": "#060A14",
+  "theme_color": "#060A14",
+  "categories": ["games", "puzzle", "arcade"]
+}

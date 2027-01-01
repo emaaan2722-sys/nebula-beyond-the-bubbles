@@ -1,0 +1,6 @@
+{
+  "name": "Nebula: Beyond the Bubbles",
+  "description": "An original science-fiction bubble shooter featuring gravity shifts, dimensional portals, evolving orbs, living worlds, boss encounters, and five cosmic realms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
